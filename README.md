@@ -14,15 +14,17 @@ A comprehensive Django REST Framework backend for an Airbnb-like platform with J
 - **Async Tasks**: Celery integration for background processing
 - **API Documentation**: Auto-generated Swagger/OpenAPI docs
 
-## Tech Stack
+## Technology Stack
 
-- Django 4.2 + Django REST Framework
-- PostgreSQL database
-- JWT authentication (djangorestframework-simplejwt)
-- GraphQL (graphene-django)
-- Celery + Redis for async tasks
-- Swagger/OpenAPI documentation (drf-spectacular)
-- Docker & Docker Compose
+- **Django 4.2**: Web framework for building robust backend applications
+- **Django REST Framework**: Toolkit for building RESTful APIs with serialization and authentication
+- **PostgreSQL**: Relational database for reliable data storage and complex queries
+- **JWT (djangorestframework-simplejwt)**: Token-based authentication for secure API access
+- **GraphQL (graphene-django)**: Alternative query language for flexible data fetching
+- **Celery**: Distributed task queue for handling background and asynchronous operations
+- **Redis**: In-memory data store used as message broker for Celery and caching
+- **Swagger/OpenAPI (drf-spectacular)**: Automatic API documentation generation
+- **Docker & Docker Compose**: Containerization for consistent development and deployment environments
 
 ## Quick Start
 
